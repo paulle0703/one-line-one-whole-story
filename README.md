@@ -6,7 +6,7 @@
 
 Entrants build a program that writes one line holding a complete tiny story: someone in it, something changing, and an ending that lands, and a judge model compares the lines two at a time against a published brief.
 
-Our entry (145 characters, one sentence): "He kept his father's unopened letters in a drawer for thirty years, then finally read them and learned his father had been writing to a stranger."
+Our entry (140 characters, one sentence): "He kept his father's unopened letters in a drawer for thirty years, finally read them and learned his father had been writing to a stranger."
 
 ## Run it
 
