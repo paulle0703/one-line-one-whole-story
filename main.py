@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "He kept his father's unopened letters in a drawer for thirty years, then finally read them and learned his father had been writing to a stranger."
+ENTRY = "He kept his father's unopened letters in a drawer for thirty years, finally read them and learned his father had been writing to a stranger."
 
 def main():
     os.makedirs("/output", exist_ok=True)
